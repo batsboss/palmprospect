@@ -1,7 +1,7 @@
 {
- "version": "0.3.5",
- "file": "PalmProspect_v0.3.5.exe",
- "size": 22096384,
- "sha256": "0ae6a3fe6826da8b867eefac0956f9cb1db2dad62a97187a76e8f54a829b57a3",
- "notes": "PalmProspect s'arrête vraiment quand on ferme sa fenêtre."
+ "version": "0.3.6",
+ "file": "PalmProspect_v0.3.6.exe",
+ "size": 22102016,
+ "sha256": "a08b76d6fc534f5611d6f8424bc5649d23515eb5682db5c0cbb31952001ac4cb",
+ "notes": "Décollage facile à déplacer et modèles de zones illustrés."
 }
