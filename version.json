@@ -1,7 +1,7 @@
 {
- "version": "0.3.3",
- "file": "PalmProspect_v0.3.3.exe",
+ "version": "0.3.4",
+ "file": "PalmProspect_v0.3.4.exe",
  "size": 22091776,
- "sha256": "685172be6fef4875f5f1728ea38872757f87b65e19899f699754af0bf3dd6b81",
- "notes": "Mises à jour automatiques par GitHub."
+ "sha256": "30d7f005b080a3aeea11da1396fc24a1eec4c2ffd8c7c165dc0e13816bd0e3c7",
+ "notes": "Les mises à jour sont maintenant vérifiées toutes les 10 minutes."
 }
