@@ -1,7 +1,7 @@
 {
- "version": "0.4.1",
- "file": "PalmProspect_v0.4.1.exe",
- "size": 25292800,
- "sha256": "8a254e4ae272c8572c381c8f62dbe8a3df6aa444b1ec4229fb4ee177cef252f7",
- "notes": "Contour autour de chaque vol, sur le plan de vol et dans le vol du drone."
+ "version": "0.4.2",
+ "file": "PalmProspect_v0.4.2.exe",
+ "size": 25300992,
+ "sha256": "d35c3bff6ea18163f19c8d2d0b364153a01b6a6adfc7fd700c64e4cdb96796ba",
+ "notes": "Vols dans l'axe de la ville, à bords droits, contour fin et noir."
 }
