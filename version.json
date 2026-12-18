@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
- "file": "PalmProspect_v0.4.0.exe",
- "size": 25289216,
- "sha256": "edc495f6da6a4e130e6aa30cdfb65be0e731762943f45c647826ad464835c9d1",
- "notes": "Vols automatiques au-dessus des maisons, cadenas, réglages du drone, décollage vertical automatique, lieux interdits cochés par défaut, bouton Relancer."
+ "version": "0.4.1",
+ "file": "PalmProspect_v0.4.1.exe",
+ "size": 25292800,
+ "sha256": "8a254e4ae272c8572c381c8f62dbe8a3df6aa444b1ec4229fb4ee177cef252f7",
+ "notes": "Contour autour de chaque vol, sur le plan de vol et dans le vol du drone."
 }
