@@ -1,7 +1,7 @@
 {
- "version": "0.4.4",
- "file": "PalmProspect_v0.4.4.exe",
- "size": 25321984,
- "sha256": "e9ce813d8785f3e76a237553d0db8042cea3eb93dae88eb24434b85e275e80f1",
- "notes": "Carte nette au zoom (carte ou photo aérienne), plein écran, petits morceaux isolés ignorés, plan de vol centré sur la ville, téléchargement de plusieurs vols."
+ "version": "0.4.5",
+ "file": "PalmProspect_v0.4.5.exe",
+ "size": 25327104,
+ "sha256": "714166a00ae224655e6560ed814472249cefe34147088324a0c235b19af8d0ca",
+ "notes": "Les fichiers Litchi sont enregistrés directement dans le dossier Plans de vol."
 }
