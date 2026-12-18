@@ -1,7 +1,7 @@
 {
- "version": "0.3.6",
- "file": "PalmProspect_v0.3.6.exe",
- "size": 22102016,
- "sha256": "a08b76d6fc534f5611d6f8424bc5649d23515eb5682db5c0cbb31952001ac4cb",
- "notes": "Décollage facile à déplacer et modèles de zones illustrés."
+ "version": "0.4.0",
+ "file": "PalmProspect_v0.4.0.exe",
+ "size": 25289216,
+ "sha256": "edc495f6da6a4e130e6aa30cdfb65be0e731762943f45c647826ad464835c9d1",
+ "notes": "Vols automatiques au-dessus des maisons, cadenas, réglages du drone, décollage vertical automatique, lieux interdits cochés par défaut, bouton Relancer."
 }
