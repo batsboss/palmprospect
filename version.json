@@ -1,7 +1,7 @@
 {
- "version": "0.4.7",
- "file": "PalmProspect_v0.4.7.exe",
- "size": 25336832,
- "sha256": "148a622de4f74e5dd8677ad4699849317d774376435b9bb09260948a975b04ce",
- "notes": "Chaque vol est rempli jusqu'à la batterie choisie : moins de vols, plus longs."
+ "version": "0.4.8",
+ "file": "PalmProspect_v0.4.8.exe",
+ "size": 25338368,
+ "sha256": "5bfb3f4dff0ea5e9f3319037c80ad326ac818f94861252de6354e2a72fa1df41",
+ "notes": "Cadenas ouvert « Déverrouillé » et cadenas fermé sur fond vert « Verrouillé »."
 }
