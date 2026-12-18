@@ -1,7 +1,7 @@
 {
- "version": "0.4.6",
- "file": "PalmProspect_v0.4.6.exe",
- "size": 25336320,
- "sha256": "8da10ca587e1d52e32ec2c83572225a79d46445a62cce068e3638bac6e855256",
- "notes": "Zoom net (carte et photo aérienne), traits fins à tous les zooms."
+ "version": "0.4.7",
+ "file": "PalmProspect_v0.4.7.exe",
+ "size": 25336832,
+ "sha256": "148a622de4f74e5dd8677ad4699849317d774376435b9bb09260948a975b04ce",
+ "notes": "Chaque vol est rempli jusqu'à la batterie choisie : moins de vols, plus longs."
 }
