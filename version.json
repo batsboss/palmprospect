@@ -1,7 +1,7 @@
 {
- "version": "0.4.3",
- "file": "PalmProspect_v0.4.3.exe",
- "size": 25303552,
- "sha256": "6083a2ff7534df8ca98b5706a45111ee80fcce6e2a0a4a5cee9c2f42d3411f96",
- "notes": "Suppression des zones interdites corrigée, calcul des vols beaucoup plus rapide."
+ "version": "0.4.4",
+ "file": "PalmProspect_v0.4.4.exe",
+ "size": 25321984,
+ "sha256": "e9ce813d8785f3e76a237553d0db8042cea3eb93dae88eb24434b85e275e80f1",
+ "notes": "Carte nette au zoom (carte ou photo aérienne), plein écran, petits morceaux isolés ignorés, plan de vol centré sur la ville, téléchargement de plusieurs vols."
 }
