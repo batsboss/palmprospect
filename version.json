@@ -1,7 +1,7 @@
 {
- "version": "0.4.2",
- "file": "PalmProspect_v0.4.2.exe",
- "size": 25300992,
- "sha256": "d35c3bff6ea18163f19c8d2d0b364153a01b6a6adfc7fd700c64e4cdb96796ba",
- "notes": "Vols dans l'axe de la ville, à bords droits, contour fin et noir."
+ "version": "0.4.3",
+ "file": "PalmProspect_v0.4.3.exe",
+ "size": 25303552,
+ "sha256": "6083a2ff7534df8ca98b5706a45111ee80fcce6e2a0a4a5cee9c2f42d3411f96",
+ "notes": "Suppression des zones interdites corrigée, calcul des vols beaucoup plus rapide."
 }
