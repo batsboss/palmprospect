@@ -1,7 +1,7 @@
 {
- "version": "0.5.0",
- "file": "PalmProspect_v0.5.0.exe",
+ "version": "0.5.1",
+ "file": "PalmProspect_v0.5.1.exe",
  "size": 25482240,
- "sha256": "131af4b856bd735608427826ab369382879f87b38538404042dba8550270e81b",
- "notes": "Pré-tri automatique : le logiciel propose les piscines sur les photos, vous confirmez ou refusez."
+ "sha256": "fe3049f8f72df9ad899bb7740f970b46258df1829e6e79cf805c1a476b62797e",
+ "notes": "Le dossier du drone F:\\DCIM\\100MEDIA est proposé par défaut pour l'import des photos."
 }
