@@ -1,7 +1,7 @@
 {
- "version": "0.4.11",
- "file": "PalmProspect_v0.4.11.exe",
- "size": 25341952,
- "sha256": "45abd956257e5f23e1e89d2fefcf9312449cd1aaa9d824e15ef059e491e198cd",
- "notes": "Au chargement des photos : décompte des fichiers RAW (DNG) et vidéos trouvés."
+ "version": "0.4.12",
+ "file": "PalmProspect_v0.4.12.exe",
+ "size": 25474560,
+ "sha256": "bffb7dd420ba59dd0d0f762c7c26542345561c3209b74c04faadd2ce2aa5a999",
+ "notes": "Les photos du drone sont copiées sur le PC ; tri des photos avec cases à cocher et suppression des autres (Corbeille)."
 }
