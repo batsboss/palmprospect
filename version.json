@@ -1,7 +1,7 @@
 {
- "version": "0.5.1",
- "file": "PalmProspect_v0.5.1.exe",
- "size": 25482240,
- "sha256": "fe3049f8f72df9ad899bb7740f970b46258df1829e6e79cf805c1a476b62797e",
- "notes": "Le dossier du drone F:\\DCIM\\100MEDIA est proposé par défaut pour l'import des photos."
+ "version": "0.5.2",
+ "file": "PalmProspect_v0.5.2.exe",
+ "size": 25482752,
+ "sha256": "e6d680f1fe6ce2149ffcdbcdbaa60f7b28636caffe3375c06683d4aa5e2ab28b",
+ "notes": "Détection des piscines turquoise pâle (testée sur une vraie vue aérienne). Les boutons ✓ ✗ restent visibles quand la piscine est au bord de la photo."
 }
