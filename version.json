@@ -1,7 +1,7 @@
 {
- "version": "0.4.8",
- "file": "PalmProspect_v0.4.8.exe",
- "size": 25338368,
- "sha256": "5bfb3f4dff0ea5e9f3319037c80ad326ac818f94861252de6354e2a72fa1df41",
- "notes": "Cadenas ouvert « Déverrouillé » et cadenas fermé sur fond vert « Verrouillé »."
+ "version": "0.4.9",
+ "file": "PalmProspect_v0.4.9.exe",
+ "size": 25338880,
+ "sha256": "c99f667b4e4e576cc538683d926c6aebf552a21cc12fe1628f0b7fb63f289598",
+ "notes": "Le drone regarde droit devant lui sur chaque ligne (cap écrit dans le fichier Litchi)."
 }
