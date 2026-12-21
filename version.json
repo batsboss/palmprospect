@@ -1,7 +1,7 @@
 {
- "version": "0.4.12",
- "file": "PalmProspect_v0.4.12.exe",
- "size": 25474560,
- "sha256": "bffb7dd420ba59dd0d0f762c7c26542345561c3209b74c04faadd2ce2aa5a999",
- "notes": "Les photos du drone sont copiées sur le PC ; tri des photos avec cases à cocher et suppression des autres (Corbeille)."
+ "version": "0.5.0",
+ "file": "PalmProspect_v0.5.0.exe",
+ "size": 25482240,
+ "sha256": "131af4b856bd735608427826ab369382879f87b38538404042dba8550270e81b",
+ "notes": "Pré-tri automatique : le logiciel propose les piscines sur les photos, vous confirmez ou refusez."
 }
