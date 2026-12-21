@@ -1,7 +1,7 @@
 {
- "version": "0.4.10",
- "file": "PalmProspect_v0.4.10.exe",
- "size": 25340928,
- "sha256": "905cf22f6f4e82badec36b8415af4035aa8a48493d7c253f9503bf48a16e5c19",
- "notes": "Réglages Litchi dans le logiciel : mode de la nacelle et sens de rotation."
+ "version": "0.4.11",
+ "file": "PalmProspect_v0.4.11.exe",
+ "size": 25341952,
+ "sha256": "45abd956257e5f23e1e89d2fefcf9312449cd1aaa9d824e15ef059e491e198cd",
+ "notes": "Au chargement des photos : décompte des fichiers RAW (DNG) et vidéos trouvés."
 }
