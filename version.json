@@ -1,7 +1,7 @@
 {
- "version": "0.5.2",
- "file": "PalmProspect_v0.5.2.exe",
- "size": 25482752,
- "sha256": "e6d680f1fe6ce2149ffcdbcdbaa60f7b28636caffe3375c06683d4aa5e2ab28b",
- "notes": "Détection des piscines turquoise pâle (testée sur une vraie vue aérienne). Les boutons ✓ ✗ restent visibles quand la piscine est au bord de la photo."
+ "version": "0.5.3",
+ "file": "PalmProspect_v0.5.3.exe",
+ "size": 25507328,
+ "sha256": "1fb3f8a87641d1121824045c33024b5d5d63a3446e93394b4c5c7ea40cde1d97",
+ "notes": "Nouveaux menus « À vérifier » et « Exemples » ; chaque ✓ / ✗ et chaque repérage est rangé en vignette dans Images\\PalmProspect\\Exemples."
 }
