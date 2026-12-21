@@ -1,7 +1,7 @@
 {
- "version": "0.4.9",
- "file": "PalmProspect_v0.4.9.exe",
- "size": 25338880,
- "sha256": "c99f667b4e4e576cc538683d926c6aebf552a21cc12fe1628f0b7fb63f289598",
- "notes": "Le drone regarde droit devant lui sur chaque ligne (cap écrit dans le fichier Litchi)."
+ "version": "0.4.10",
+ "file": "PalmProspect_v0.4.10.exe",
+ "size": 25340928,
+ "sha256": "905cf22f6f4e82badec36b8415af4035aa8a48493d7c253f9503bf48a16e5c19",
+ "notes": "Réglages Litchi dans le logiciel : mode de la nacelle et sens de rotation."
 }
