@@ -1,7 +1,7 @@
 {
- "version": "0.5.3",
- "file": "PalmProspect_v0.5.3.exe",
- "size": 25507328,
- "sha256": "1fb3f8a87641d1121824045c33024b5d5d63a3446e93394b4c5c7ea40cde1d97",
- "notes": "Nouveaux menus « À vérifier » et « Exemples » ; chaque ✓ / ✗ et chaque repérage est rangé en vignette dans Images\\PalmProspect\\Exemples."
+ "version": "0.5.4",
+ "file": "PalmProspect_v0.5.4.exe",
+ "size": 25509376,
+ "sha256": "19474560835fa0620be07e7973717cb5834395885ed99e201db01255555070eb",
+ "notes": "Réglage « Forcer le mode photo » (arrête la vidéo et prend une photo au début du vol). Pensez à désactiver « Auto record » dans Litchi."
 }
