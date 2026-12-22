@@ -1,7 +1,7 @@
 {
- "version": "0.5.5",
- "file": "PalmProspect_v0.5.5.exe",
- "size": 25509888,
- "sha256": "35023c9fef99fc03cfa33081c2ae6be5374594b5ebd8b7207134550f733797a4",
- "notes": "Moins de fausses piscines (panneaux solaires, voitures, trampolines), cadres lisibles au zoom, nombre de repérages par type, vitesse d'obturation affichée."
+ "version": "0.5.6",
+ "file": "PalmProspect_v0.5.6.exe",
+ "size": 25520640,
+ "sha256": "ba6d76673419cc05f163222c4ae5042b3174ed88ab27c074b82e456dfda137dc",
+ "notes": "Carte Google Maps qui suit la photo et adresse approximative sous la photo."
 }
