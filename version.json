@@ -1,7 +1,7 @@
 {
- "version": "0.5.4",
- "file": "PalmProspect_v0.5.4.exe",
- "size": 25509376,
- "sha256": "19474560835fa0620be07e7973717cb5834395885ed99e201db01255555070eb",
- "notes": "Réglage « Forcer le mode photo » (arrête la vidéo et prend une photo au début du vol). Pensez à désactiver « Auto record » dans Litchi."
+ "version": "0.5.5",
+ "file": "PalmProspect_v0.5.5.exe",
+ "size": 25509888,
+ "sha256": "35023c9fef99fc03cfa33081c2ae6be5374594b5ebd8b7207134550f733797a4",
+ "notes": "Moins de fausses piscines (panneaux solaires, voitures, trampolines), cadres lisibles au zoom, nombre de repérages par type, vitesse d'obturation affichée."
 }
