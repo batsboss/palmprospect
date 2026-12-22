@@ -1,7 +1,7 @@
 {
- "version": "0.5.6",
- "file": "PalmProspect_v0.5.6.exe",
- "size": 25520640,
- "sha256": "ba6d76673419cc05f163222c4ae5042b3174ed88ab27c074b82e456dfda137dc",
- "notes": "Carte Google Maps qui suit la photo et adresse approximative sous la photo."
+ "version": "0.5.7",
+ "file": "PalmProspect_v0.5.7.exe",
+ "size": 25522688,
+ "sha256": "cea14bea6ad53cc4c2efc097b0f1bd642a930293507d6cf87e7bffa86b6735cf",
+ "notes": "Correction : les vignettes d'exemples ne sont plus chargées comme des photos du drone."
 }
